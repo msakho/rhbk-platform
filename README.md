@@ -6,6 +6,10 @@ External Secrets Operator (ESO) et Vault.
 Il complète le dépôt **applicatif** [`rhbk-gitops`](https://github.com/msakho/rhbk-gitops), qui
 déploie les instances Keycloak (CR, routes, ExternalSecrets) avec des droits limités.
 
+Tout recréer sur un nouveau cluster (domaine, Vault, restauration des données) : procédure
+[`docs/reconstruction.md`](https://github.com/msakho/rhbk-gitops/blob/main/docs/reconstruction.md) du dépôt
+`rhbk-gitops` ; le script `tools/change-cluster.sh` de ce dépôt met aussi à jour celui-ci.
+
 | | `rhbk-platform` (ce dépôt) | `rhbk-gitops` |
 |---|---|---|
 | Responsables | administrateurs | équipe applicative |
