@@ -241,7 +241,7 @@ Grafana (section suivante) garde les tableaux officiels détaillés de Keycloak 
 
 ## Grafana
 
-URL : `https://grafana.apps.cluster-nnljw.nnljw.sandbox742.opentlc.com` → **Log in with OpenShift**.
+URL : `https://grafana.apps.cluster-nn97p.nn97p.sandbox781.opentlc.com` → **Log in with OpenShift**.
 Accès réservé aux comptes autorisés à lire les services du namespace `grafana` (administrateurs du
 cluster), avec le rôle Grafana *Editor*. Pas de formulaire de connexion Grafana.
 
