@@ -1,0 +1,18 @@
+# Barman Cloud plugin of CloudNativePG: PostgreSQL backups and WAL archiving to S3.
+# Official manifest, pinned version (not in the OpenShift catalog). Needs cert-manager.
+# Must be in the namespace of the CloudNativePG operator. On a disconnected cluster: copy the
+# manifest here and mirror its two images (plugin and sidecar).
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - https://github.com/cloudnative-pg/plugin-barman-cloud/releases/download/v0.16.0/manifest.yaml
+patches:
+  # OpenShift assigns the UID itself (SCC restricted-v2): no fixed UID.
+  - target:
+      kind: Deployment
+      name: barman-cloud
+    patch: |-
+      - op: remove
+        path: /spec/template/spec/containers/0/securityContext/runAsUser
+      - op: remove
+        path: /spec/template/spec/containers/0/securityContext/runAsGroup

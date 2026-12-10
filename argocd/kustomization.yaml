@@ -6,6 +6,7 @@ resources:
   - applications/rhbk-operator-dev.yaml
   - applications/eso-operator.yaml
   - applications/cnpg-operator.yaml
+  - applications/cnpg-barman-plugin.yaml
   - applications/vault.yaml
   - applications/eso-config.yaml
   - applications/platform-monitoring.yaml
