@@ -27,6 +27,7 @@ argocd/
     rhbk-operator-prod.yaml      operators/rhbk/overlays/prod -> namespace rhbk
     rhbk-operator-dev.yaml       operators/rhbk/overlays/dev  -> namespace rhbk-dev
     eso-operator.yaml            operators/eso                -> namespace external-secrets-operator
+    cnpg-operator.yaml           operators/cnpg               -> CloudNativePG, namespace cnpg-system
     vault.yaml                   chart Helm hashicorp/vault 0.34.1 + vault/values.yaml -> namespace vault
     eso-config.yaml              eso/ (ExternalSecretsConfig + ClusterSecretStore)
     platform-monitoring.yaml     monitoring/ -> surveillance des projets utilisateur + alertes plateforme
